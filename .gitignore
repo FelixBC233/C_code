@@ -1,0 +1,38 @@
+# ---- Visual Studio / MSBuild ----
+.vs/
+ipch/
+*.ipch
+*.suo
+*.user
+*.userosscache
+*.VC.db
+*.VC.opendb
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.cache
+
+# ---- build outputs ----
+x64/
+x86/
+ARM64/
+Debug/
+Release/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+
+# ---- OS junk ----
+Thumbs.db
+Desktop.ini
+.DS_Store

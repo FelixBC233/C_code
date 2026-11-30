@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StuGMS/StuGMS.vcxproj" Id="95f1be56-a892-4e1d-89fc-0d7ad2a27bd2" />
+</Solution>
